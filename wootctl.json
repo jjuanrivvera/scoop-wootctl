@@ -1,12 +1,12 @@
 {
-    "version": "0.5.5",
+    "version": "0.5.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/wootctl/releases/download/v0.5.5/wootctl_0.5.5_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/wootctl/releases/download/v0.5.6/wootctl_0.5.6_windows_amd64.zip",
             "bin": [
                 "wootctl.exe"
             ],
-            "hash": "c0aba290ccabe8cf74469c3df5db03a5805c580a1b7877e3f98089fb78f29725"
+            "hash": "903d0b8a71334c0fe79868b483f5964961765741cd1b5ac031c86a346f7de607"
         }
     }
 }
